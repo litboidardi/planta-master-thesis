@@ -1,0 +1,4 @@
+model,dataset,cv,accuracy,balanced_accuracy,macro_f1
+KMeans_handcrafted,full58,full-dataset exploratory,0.4827586206896552,0.5085251491901108,0.4782790309106099
+LogReg_handcrafted,full58,LeaveOnePlantOut,0.7241379310344828,0.7337311736288719,0.7300858170423389
+RandomForest_handcrafted,full58,LeaveOnePlantOut,0.6206896551724138,0.6336080325850147,0.631055900621118

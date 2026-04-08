@@ -1,0 +1,21 @@
+# Raw data
+data/raw/
+data/interim/
+data/processed/
+data/external/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Outputs
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.docx
+*.xlsx
+*.zip
